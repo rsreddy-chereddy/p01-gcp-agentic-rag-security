@@ -1,0 +1,10 @@
+[
+  {"question": "Within how many days can a customer raise a card dispute?",
+   "ground_truth": "Within 60 days of the statement date."},
+  {"question": "What is the customer liability if fraud is reported within 3 days?",
+   "ground_truth": "Zero customer liability."},
+  {"question": "How often must high-risk customers refresh KYC?",
+   "ground_truth": "Every 2 years."},
+  {"question": "What happens if KYC is not refreshed 60 days after the due date?",
+   "ground_truth": "Outbound transactions are restricted until documents are submitted."}
+]
